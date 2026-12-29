@@ -1,0 +1,27 @@
+﻿muuttuja;arvo;yksikko;varmuus;lahde_ja_perustelu
+teho_mw;50;MW;Julkinen;Sunfire 2024: viisi 10 MW:n paineistettua alkalielektrolyysimoduulia
+metaani_gwh_v;190;GWh/v;Julkinen;h2-international.com 11/2026 (investointipäätös)
+lampo_gwh_v;200;GWh/v;Julkinen;Tampereen Energia, tiedote 20.11.2026
+co2_t_v;40000;t/v;Julkinen;h2-international.com 11/2026. Biogeeninen CO2 Tarastenjärven jätevoimalasta
+investointi_meur;300;M€;Julkinen;Yli 300 M€ (h2-international.com, Standard Chartered 11/2026). Todellinen luku on suurempi
+investointituki_meur;45,8;M€;Julkinen;TEM 21.12.2022: 45 771 985 €. Maksuajankohta oma oletus (rakennusaikana)
+hyoty_metaani;0,54;MWh/MWh;Lähteestä;KIT/HELMETH: perinteinen teollinen P2G muuttaa noin 54 % sähköstä metaaniksi
+sahko_gwh_v;352;GWh/v;Johdettu;190 / 0,54. Vastaa noin 7 000 täyden tehon tuntia
+hyoty_lampo;0,57;MWh/MWh;Johdettu;200 GWh / 352 GWh
+co2_t_per_mwh;0,21;t/MWh metaania;Johdettu;40 000 t / 190 GWh
+lammon_hinta;25;EUR/MWh;Lähteestä (vertailu);Tampereen Energian hukkalämpöhinnasto (<1 MW) 20–30 €/MWh kevättalvella, Fortum 13–50 €/MWh ulkolämpötilan mukaan. Ren-Gasin sopimushinta ei julkinen
+co2_hinta;0;EUR/t;Oletus;Talteenotto on laitoksen omaa tekniikkaa ja sisältyy investointiin. Tampereen Energian sopimusehdot eivät julkisia. Herkkyys 0–30
+siirto_ja_vero;6,2;EUR/MWh;Lähteestä;Fingrid 2026: kulutusmaksu 10,47 (talviarki) ja 2,97 (muu aika), ottomaksu 1,07, painotettuna noin 4,8. Sähkövero II 1,35 (vero.fi 1.4.2026). Paikallisverkon maksut puuttuvat
+kiinteat_kulut_osuus;0,03;osuus investoinnista/v;Lähteestä;IEA Global Hydrogen Review 2026, Assumptions Annex: Fixed OPEX 3 % of CAPEX
+pinoston_vaihto_meur;12;M€;Lähteestä (karkea);US DOE: alkalipinoston elinikä 60 000 h (2022), hinta noin 250 $/kW. 50 MW × 250 $/kW ≈ 12 M€
+pinoston_vaihto_vuosi;2039;vuosi;Johdettu;60 000 h / noin 7 000 h/v ≈ 9 vuotta tuotannon alusta
+rakentaminen_alku;2027;vuosi;Julkinen;Investointipäätös 11/2026, rakentaminen alkaa heti
+tuotanto_alku;2030;vuosi;Johdettu;Valmistuminen 2029 (h2-international.com), ensimmäinen täysi vuosi 2030
+inv_osuus_2027;0,3;osuus;Oletus;Investoinnin ajoitus ei julkinen
+inv_osuus_2028;0,4;osuus;Oletus;Investoinnin ajoitus ei julkinen
+inv_osuus_2029;0,3;osuus;Oletus;Investoinnin ajoitus ei julkinen
+kayttoika_v;20;vuotta;Oletus;Tavallinen pitoaika vety- ja P2X-laskelmissa. Ei jäännösarvoa
+wacc;0,07;osuus;Lähteestä (vaihteluväli);Agora/Deloitte 2024: 6 % EU-perusoletus. Andritz: 7 % matalan ja 10 % korkean riskin P2X-hanke. Aurora: 8 %. Herkkyys 6–10 %
+yhteisovero;0,18;osuus;Julkinen;vero.fi: 18 % verovuodesta 2027
+poistoaika_v;20;vuotta;Yksinkertaistus;Tasapoisto. Suomen verotuksessa koneille 25 % menojäännöspoisto
+metaanin_hinta;200;EUR/MWh;Vertailu;Ei julkista sopimushintaa. Vertailu: bio-LNG yli 200 €/MWh, kun päästövähenemä noin 200 % (S&P). Saksan RED-biometaanin preemio noin 140 €/MWh maakaasun yli (Argus). E-metaanin kustannusarviot 136–158 €/MWh. Ratkaistaan nollakatehintana

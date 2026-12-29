@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+20??.csv
+hinnat_fi.csv
+Yhteenveto.md
+E-metaani_ja_Power-to-X.md
