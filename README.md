@@ -1,6 +1,6 @@
 # Joustava e-metaani: kannattaako 50 MW:n laitosta ajaa jatkuvasti vai sähkön hinnan mukaan?
 
-Itsenäinen harjoitusprojekti, joka perustuu vain julkisiin lähteisiin ja omiin oletuksiini. Se ei ole arvio minkään yrityksen hankkeen todellisesta kannattavuudesta.
+Projekti, joka perustuu vain julkisiin lähteisiin ja omiin oletuksiin. Se ei ole arvio minkään yrityksen hankkeen todellisesta kannattavuudesta.
 
 ## Tulokset lyhyesti
 
